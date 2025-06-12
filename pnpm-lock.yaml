@@ -17,9 +17,6 @@ importers:
       chartjs-plugin-annotation:
         specifier: ^2.2.1
         version: 2.2.1(chart.js@3.9.1)
-      chartjs-plugin-autocolors:
-        specifier: ^0.3.1
-        version: 0.3.1(@kurkle/color@0.3.4)(chart.js@3.9.1)
       chartjs-plugin-datalabels:
         specifier: ^2.2.0
         version: 2.2.0(chart.js@3.9.1)
@@ -503,9 +500,6 @@ packages:
   '@jsdevtools/ono@7.1.3':
     resolution: {integrity: sha512-4JQNk+3mVzK3xh2rqd6RB4J46qUR19azEHBneZyTZM+c456qOrbbM/5xcR8huNCCcbVt7+UmizG6GuUvPvKUYg==}
 
-  '@kurkle/color@0.3.4':
-    resolution: {integrity: sha512-M5UknZPHRu3DEDWoipU6sE8PdkZ6Z/S+v4dD+Ke8IaNlpdSQah50lz1KtcFBa2vsdOnwbbnxJwVM4wty6udA5w==}
-
   '@nodelib/fs.scandir@2.1.5':
     resolution: {integrity: sha512-vq24Bq3ym5HEQm2NKCr3yXDwjc7vTsEThRDnkp2DK9p1uqLR+DHurm/NOTo0KG7HYHU7eppKZj3MyqYuMBf62g==}
     engines: {node: '>= 8'}
@@ -849,12 +843,6 @@ packages:
     resolution: {integrity: sha512-RL9UtrFr2SXd7C47zD0MZqn6ZLgrcRt3ySC6cYal2amBdANcYB1QcwFXcpKWAYnO4SGJYRok7P5rKDDNgJMA/w==}
     peerDependencies:
       chart.js: '>=3.7.0'
-
-  chartjs-plugin-autocolors@0.3.1:
-    resolution: {integrity: sha512-8FHemt0Ef5BM7kQimh4eAkCRFPBav4seUFi7nEaShX+DjZMU9V4LqEDgXNglKbnYTTn3QmoG4v9gyiQDUAk9WQ==}
-    peerDependencies:
-      '@kurkle/color': ^0.3.1
-      chart.js: '>=2'
 
   chartjs-plugin-datalabels@2.2.0:
     resolution: {integrity: sha512-14ZU30lH7n89oq+A4bWaJPnAG8a7ZTk7dKf48YAzMvJjQtjrgg5Dpk9f+LbjCF6bpx3RAGTeL13IXpKQYyRvlw==}
@@ -2731,8 +2719,6 @@ snapshots:
 
   '@jsdevtools/ono@7.1.3': {}
 
-  '@kurkle/color@0.3.4': {}
-
   '@nodelib/fs.scandir@2.1.5':
     dependencies:
       '@nodelib/fs.stat': 2.0.5
@@ -3133,11 +3119,6 @@ snapshots:
 
   chartjs-plugin-annotation@2.2.1(chart.js@3.9.1):
     dependencies:
-      chart.js: 3.9.1
-
-  chartjs-plugin-autocolors@0.3.1(@kurkle/color@0.3.4)(chart.js@3.9.1):
-    dependencies:
-      '@kurkle/color': 0.3.4
       chart.js: 3.9.1
 
   chartjs-plugin-datalabels@2.2.0(chart.js@3.9.1):
